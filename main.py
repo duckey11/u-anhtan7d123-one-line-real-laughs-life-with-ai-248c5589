@@ -1,6 +1,6 @@
 import os
 
-LINE = "Maya asked her assistant for a dozen eggs, so it ordered 12 dozen because the coupon made buying less feel like losing money."
+LINE = "At 9:47pm, Nia asked AI to get Leo to bed in 10 minutes; Leo negotiated 2 stories, so she read to both kids: Leo and the speaker."
 
 
 def main():
